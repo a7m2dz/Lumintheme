@@ -1,0 +1,28 @@
+
+// Colors
+$main-color: var(--color-primary);
+$infinte-color: var(--infinte-color);
+$main-text-color: var(--main-text-color);
+
+:root {
+  --infinte-color: #c9c9c9;
+  --main-text-color: #ffffff;
+  --main-text-color-dark: #ffffff;
+
+  /* current */
+  --color-primary: #A84EDC;
+  --color-primary-d: #7d32ac;
+  --color-primary-l: #C86BFF;
+  --color-primary-reverse: #6F93FF;
+  --color-text: #B8BED3;
+  --bg-gray: #0B0D16;
+  --color-grey: #161A26;
+  --color-light-grey: #252B3D;
+  /* font-size */
+  --font-sm: 0.8685714286rem;
+  /* font-family: ; */
+  --font-main: "Tajawal", "IBM Plex Sans Arabic", system-ui, sans-serif;
+
+  /* plugins */
+  --mm-ocd-width: calc(100% - 51px);
+}

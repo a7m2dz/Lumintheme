@@ -1,0 +1,55 @@
+/* LUMIN: premium streaming-store surface */
+:root { color-scheme: dark; }
+body { background:#0B0D16; color:#fff; font-family:var(--font-main); }
+body, .s-block { background-color:#0B0D16; }
+.container--breadcrumbs .breadcrumbs { color:#B8BED3; }
+.bg-white, .s-block, .s-product-card, .s-cart-summary, .s-cart-summary-card { background:#161A26 !important; }
+.text-gray-900, .text-gray-800, .text-black { color:#fff !important; }
+.text-gray-500, .text-gray-600, .color-grey { color:#B8BED3 !important; }
+.border-gray-200, .border-gray-100, .border-b, .border-t { border-color:#252B3D !important; }
+
+.lumin-header { position:relative; z-index:40; }
+.lumin-header .top-navbar { display:none; }
+.lumin-header .main-nav-container, .lumin-header .main-nav-container .inner { background:rgba(11,13,22,.82); border-bottom:1px solid rgba(255,255,255,.08); backdrop-filter:blur(18px); }
+.lumin-header .main-nav-container.fixed-pinned .inner { background:rgba(11,13,22,.9); box-shadow:0 10px 35px rgba(0,0,0,.35); }
+.lumin-header .navbar-brand img { max-height:50px; max-width:145px; }
+.lumin-header .main-menu > li > a, .lumin-header .s-cart-summary-total { color:#fff; }
+.lumin-header .main-menu > li > a:hover, .lumin-header .main-menu > li.is-active > a { color:#C86BFF; }
+.lumin-header .header-btn__icon { border-color:#343b51; background:#161A26; color:#fff; }
+
+.lumin-hero { position:relative; overflow:hidden; padding:52px 0 68px; background:radial-gradient(circle at 85% 25%,rgba(168,78,220,.32),transparent 24%),radial-gradient(circle at 12% 80%,rgba(111,147,255,.18),transparent 26%),#0B0D16; }
+.lumin-hero:before { content:""; position:absolute; inset:0; opacity:.55; background:linear-gradient(115deg,#0B0D16 10%,transparent 72%); }
+.lumin-hero__grid { position:relative; display:grid; grid-template-columns:1.12fr .88fr; gap:36px; align-items:center; min-height:510px; border:1px solid #252B3D; border-radius:28px; padding:52px; background:linear-gradient(135deg,rgba(22,26,38,.96),rgba(11,13,22,.8)); box-shadow:0 28px 75px rgba(0,0,0,.35); }
+.lumin-eyebrow { color:#C86BFF; font-size:.75rem; font-weight:800; letter-spacing:.13em; }
+.lumin-hero h1 { margin:16px 0; font-size:clamp(2.8rem,6vw,5.2rem); line-height:1.04; font-weight:900; background:linear-gradient(135deg,#fff 35%,#d4c1ff 65%,#88a9ff); -webkit-background-clip:text; color:transparent; }
+.lumin-hero p { max-width:600px; color:#B8BED3; font-size:1.15rem; line-height:1.9; }
+.lumin-hero__actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+.lumin-hero .btn { border-radius:16px; padding:13px 23px; font-weight:800; }
+.lumin-hero .btn--primary { border:0; background:linear-gradient(135deg,#A84EDC,#8B63F8,#6F93FF); box-shadow:0 13px 30px rgba(168,78,220,.3); }
+.lumin-hero .btn--outline-primary { border-color:#4a526b; color:#fff; background:#ffffff0d; }
+.lumin-hero__media { display:grid; grid-template-columns:repeat(2,1fr); gap:13px; }
+.lumin-hero__media div { display:flex; min-height:145px; padding:18px; flex-direction:column; justify-content:flex-end; border:1px solid rgba(255,255,255,.16); border-radius:20px; background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.035)); box-shadow:0 14px 32px rgba(0,0,0,.22); }
+.lumin-hero__media div:nth-child(2) { transform:translateY(30px); }.lumin-hero__media div:nth-child(3) { transform:translateY(-12px); }
+.lumin-feature-icon { display:inline-flex; width:42px; height:42px; align-items:center; justify-content:center; color:#C86BFF; filter:drop-shadow(0 0 9px rgba(200,107,255,.28)); }
+.lumin-feature-icon svg { width:100%; height:100%; }
+.lumin-hero__media span:not(.lumin-feature-icon) { margin-top:8px; font-weight:800; }
+
+.s-block--slider-products, .s-block--featured-products, .s-block--products-slider { background:#0B0D16 !important; }
+.s-block__title, .s-block__title h2, .s-block h2 { color:#fff !important; font-weight:900; letter-spacing:-.02em; }
+.s-product-card { border:1px solid #252B3D; border-radius:20px !important; overflow:hidden; transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease; }
+.s-product-card:hover { transform:translateY(-6px); border-color:#A84EDC; box-shadow:0 18px 38px rgba(168,78,220,.18); }
+.s-product-card .s-product-card-content-title, .s-product-card h3 { color:#fff !important; }.s-product-card .s-product-card-sale-price h4, .s-product-card h4 { color:#C86BFF !important; }
+.s-product-card .s-button-primary { background:linear-gradient(135deg,#A84EDC,#6F93FF); border-radius:14px; }
+
+.lumin-product-page { padding-bottom:72px; }.lumin-product-shell { gap:34px; }.lumin-product-shell .sidebar { border:1px solid #252B3D; border-radius:22px; padding:10px; background:#161A26; }
+.lumin-product-shell .details-slider { border-radius:16px !important; overflow:hidden; }.lumin-product-panel { padding:28px; border:1px solid #252B3D; border-radius:22px; background:#161A26; }
+.lumin-product-panel h1 { color:#fff !important; font-size:clamp(1.6rem,3vw,2.35rem); }.lumin-product-panel .product__description { color:#B8BED3; }.lumin-product-panel .total-price, .lumin-product-panel .text-xl.font-bold { color:#C86BFF !important; }
+.lumin-product-panel form > section { background:#111521 !important; border:1px solid #252B3D; }.lumin-product-panel salla-add-product-button .s-button-primary { border-radius:16px; background:linear-gradient(135deg,#A84EDC,#8B63F8,#6F93FF); box-shadow:0 12px 26px rgba(168,78,220,.3); }
+.lumin-product-panel salla-quantity-input, .lumin-product-panel .s-form-control { border-radius:14px; }
+
+.lumin-cart-page .cart-item, .lumin-cart-page #cart-gifting, .lumin-cart-page [id="free-shipping"], .lumin-cart-page .s-cart-summary-card { border:1px solid #252B3D; border-radius:20px !important; background:#161A26 !important; box-shadow:none; }
+.lumin-cart-page .cart-item img { border-color:#343b51 !important; }.lumin-cart-page .s-button-primary { background:linear-gradient(135deg,#A84EDC,#6F93FF); border-radius:15px; }
+
+.store-footer, footer { background:#080a11 !important; border-top:1px solid #252B3D; color:#B8BED3; }.store-footer h3, .store-footer h4, footer h3, footer h4 { color:#fff; }
+@media(max-width:768px) { .lumin-hero { padding:24px 0 42px; }.lumin-hero__grid { grid-template-columns:1fr; min-height:auto; padding:34px 24px; }.lumin-hero__media { max-width:420px; }.lumin-product-panel { margin-top:0; padding:20px; }.lumin-product-shell { gap:18px; } }
+@media(max-width:420px) { .lumin-hero h1 { font-size:2.55rem; }.lumin-hero__media div { min-height:100px; }.lumin-hero__media div:nth-child(2),.lumin-hero__media div:nth-child(3) { transform:none; } }
